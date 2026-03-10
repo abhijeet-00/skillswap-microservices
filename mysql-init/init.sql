@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS skillswap_userdb;
+CREATE DATABASE IF NOT EXISTS skillswap_skillDB;

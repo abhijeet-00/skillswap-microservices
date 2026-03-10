@@ -1,0 +1,27 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: user-service
+  rabbitmq:
+    host: rabbitmq
+    port: 5672
+    username: guest
+    password: guest
+  datasource:
+    url: jdbc:mysql://mysql-db:3306/skillswap_userdb
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+jwt:
+  secret: mysupersecretkeymakingitmorethan32chars
+  expiration: 3600000
+
+
+
