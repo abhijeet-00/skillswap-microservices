@@ -15,6 +15,7 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         return http.csrf(AbstractHttpConfigurer::disable).authorizeHttpRequests(auth ->
         auth.anyRequest().permitAll()).build();
+        //this is a temporary configuration to allow all requests without authentication. In production, you should configure it properly to secure your endpoints.
     }
 
 }
