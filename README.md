@@ -5,7 +5,8 @@ SkillSwap is a microservices-based backend platform where users can exchange the
 ## Tech Stack
 Java, Spring Boot, RabbitMQ, PostgreSQL, Redis, Docker, AWS
 Upcoming integration of CI/CD pipeline along with some units tests
-CI/CD integration is in progress
+Deploy to AWS
+
 
 ## Architecture
 - API Gateway
